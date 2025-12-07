@@ -8,4 +8,5 @@ import java.util.List;
 @Mapper
 public interface IStrategyAwardDao {
     List<StrategyAward> querryStrategyAwardList();
+    List<StrategyAward> queryStrategyAwardListByStrategyId(Long strategyId);
 }
