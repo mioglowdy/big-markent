@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: big-market-P-app
+  profiles:
+    active: dev
