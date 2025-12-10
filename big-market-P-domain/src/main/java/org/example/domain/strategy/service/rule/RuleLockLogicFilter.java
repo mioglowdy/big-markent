@@ -22,6 +22,7 @@ import javax.annotation.Resource;
 public class RuleLockLogicFilter implements ILogicFilter<RuleActionEntity.RaffleCenterEntity>{
     @Resource
     private IStrategyRepository repository;
+
     private Long userRaffleCount = 0L;
     @Override
     public RuleActionEntity<RuleActionEntity.RaffleCenterEntity> filter(RuleMatterEntity ruleMatterEntity) {

@@ -116,9 +116,7 @@ public class StrategyRepository implements IStrategyRepository {
         strategyRuleReq.setStrategyId(strategyId);
         strategyRuleReq.setAwardId(awardId);
         strategyRuleReq.setRuleModel(ruleModel);
-        StrategyRule strategyRuleRsp = strategyRuleDao.queryStrategyRule(strategyRuleReq);
-        log.info("strategyRuleRsp:"+strategyRuleRsp);
-        return strategyRuleRsp.getRuleValue();
+        return strategyRuleDao.queryStrategyRuleValue(strategyRuleReq);
     }
 
     @Override
