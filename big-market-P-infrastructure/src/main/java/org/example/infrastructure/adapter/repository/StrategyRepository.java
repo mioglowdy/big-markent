@@ -4,6 +4,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.example.domain.strategy.model.Entity.StrategyAwardEntity;
 import org.example.domain.strategy.model.Entity.StrategyEntity;
 import org.example.domain.strategy.model.Entity.StrategyRuleEntity;
+import org.example.domain.strategy.model.valobj.StrategyAwardRuleModelVO;
 import org.example.domain.strategy.repository.IStrategyRepository;
 import org.example.infrastructure.persistent.dao.IStrategyAwardDao;
 import org.example.infrastructure.persistent.dao.IStrategyDao;
@@ -120,5 +121,13 @@ public class StrategyRepository implements IStrategyRepository {
         return strategyRuleRsp.getRuleValue();
     }
 
+    @Override
+    public StrategyAwardRuleModelVO queryStrategyAwardRuleModelVO(Long strategyId, Integer awardId) {
+        StrategyAward strategyAward = new StrategyAward();
+        strategyAward.setStrategyId(strategyId);
+        strategyAward.setAwardId(awardId);
+        String ruleModels = strategyAwardDao.queryStrategyAwardRuleModels(strategyAward);
+        return StrategyAwardRuleModelVO.builder().ruleModels(ruleModels).build();
+    }
 
 }

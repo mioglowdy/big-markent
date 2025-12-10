@@ -9,4 +9,6 @@ import java.util.List;
 public interface IStrategyAwardDao {
     List<StrategyAward> querryStrategyAwardList();
     List<StrategyAward> queryStrategyAwardListByStrategyId(Long strategyId);
+
+    String queryStrategyAwardRuleModels(StrategyAward strategyAward);
 }

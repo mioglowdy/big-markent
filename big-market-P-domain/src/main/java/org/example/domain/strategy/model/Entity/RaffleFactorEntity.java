@@ -15,4 +15,6 @@ public class RaffleFactorEntity {
     private String userId;
     //策略Id
     private Long strategyId;
+    /** 奖品ID */
+    private Integer awardId;
 }
