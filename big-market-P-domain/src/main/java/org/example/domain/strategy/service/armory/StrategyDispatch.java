@@ -19,7 +19,7 @@ import java.util.*;
 @Slf4j
 @Service
 
-public class StrategyArmoryDispatch implements IStrategyArmory,IStrategyDispatch {
+public class StrategyDispatch implements IStrategyArmory,IStrategyDispatch {
     @Resource
     private IStrategyRepository repository;
     @Override

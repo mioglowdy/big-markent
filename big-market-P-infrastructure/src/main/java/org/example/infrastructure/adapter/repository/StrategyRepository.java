@@ -109,4 +109,16 @@ public class StrategyRepository implements IStrategyRepository {
         return redisService.getValue(Constants.RedisKey.STRATEGY_RATE_RANGE_KEY + key);
     }
 
+    @Override
+    public String queryStrategyRuleValue(Long strategyId, Integer awardId, String ruleModel) {
+        StrategyRule strategyRuleReq = new StrategyRule();
+        strategyRuleReq.setStrategyId(strategyId);
+        strategyRuleReq.setAwardId(awardId);
+        strategyRuleReq.setRuleModel(ruleModel);
+        StrategyRule strategyRuleRsp = strategyRuleDao.queryStrategyRule(strategyRuleReq);
+        log.info("strategyRuleRsp:"+strategyRuleRsp);
+        return strategyRuleRsp.getRuleValue();
+    }
+
+
 }

@@ -23,4 +23,6 @@ public interface IStrategyRepository {
 
     int getRateRange(String key);
 
+
+    String queryStrategyRuleValue(Long strategyId, Integer awardId, String ruleModel);
 }
