@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="big-market-P" target="1.8" />
+      <module name="big-market-P-api" target="1.8" />
+      <module name="big-market-P-app" target="1.8" />
+      <module name="big-market-P-domain" target="1.8" />
+      <module name="big-market-P-infrastructure" target="1.8" />
+      <module name="big-market-P-trigger" target="1.8" />
+      <module name="big-market-P-types" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="big-market-P" options="-parameters" />
+      <module name="big-market-P-api" options="-parameters" />
+      <module name="big-market-P-app" options="-parameters" />
+      <module name="big-market-P-domain" options="-parameters" />
+      <module name="big-market-P-infrastructure" options="-parameters" />
+      <module name="big-market-P-trigger" options="-parameters" />
+      <module name="big-market-P-types" options="-parameters" />
+    </option>
+  </component>
+</project>

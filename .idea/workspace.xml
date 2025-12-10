@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="581ad661-cbca-44cb-8075-23fa7235be95" name="更改" comment="mioglow-amory-rule-before" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="mybatis" />
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="AnnotationType" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="strategy-raffle-before" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;mioglowdy&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/mioglowdy/big-markent.git&quot;,
+    &quot;accountId&quot;: &quot;ac85d1ec-2d50-46a7-a2d9-1af9e846815d&quot;
+  },
+  &quot;editorReviewEnabled&quot;: false
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/big-market-P-app/src/test/java/org/example/test/domain/StrategyTest.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/big-market-P-domain/src/main/java/org/example/domain/strategy/service/rule/RuleWeightLogicFilter.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="36F8no4ij5f4BUPczoG2SgB5oIO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.ApiTest.test.executor": "Run",
+    "JUnit.RaffleStrategyTest.test_performRaffle.executor": "Run",
+    "JUnit.RaffleStrategyTest.test_performRaffle_blacklist.executor": "Run",
+    "JUnit.StrategyTest.testStrategy.executor": "Run",
+    "JUnit.StrategyTest.test_getRandomAwardId.executor": "Run",
+    "JUnit.StrategyTest.test_getRandomAwardId_ruleWeightValue.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "Maven.big-market-P [clean].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "D:/NewProject/big-market-P/big-market-P-infrastructure/src/main/java/org/example/infrastructure/redis",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "fileTemplates",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
+  }
+}]]></component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\NewProject\big-market-P\big-market-P-infrastructure\src\main\java\org\example\infrastructure\redis" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.RaffleStrategyTest.test_performRaffle_blacklist">
+    <configuration name="RaffleStrategyTest.test_performRaffle" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="big-market-P-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.test.domain.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.test.domain" />
+      <option name="MAIN_CLASS_NAME" value="org.example.test.domain.RaffleStrategyTest" />
+      <option name="METHOD_NAME" value="test_performRaffle" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RaffleStrategyTest.test_performRaffle_blacklist" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="big-market-P-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.test.domain.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.test.domain" />
+      <option name="MAIN_CLASS_NAME" value="org.example.test.domain.RaffleStrategyTest" />
+      <option name="METHOD_NAME" value="test_performRaffle_blacklist" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StrategyTest.testStrategy" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="big-market-P-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.test.domain.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.test.domain" />
+      <option name="MAIN_CLASS_NAME" value="org.example.test.domain.StrategyTest" />
+      <option name="METHOD_NAME" value="testStrategy" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StrategyTest.test_getRandomAwardId" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="big-market-P-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.test.domain.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.test.domain" />
+      <option name="MAIN_CLASS_NAME" value="org.example.test.domain.StrategyTest" />
+      <option name="METHOD_NAME" value="test_getRandomAwardId" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StrategyTest.test_getRandomAwardId_ruleWeightValue" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="big-market-P-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.test.domain.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.test.domain" />
+      <option name="MAIN_CLASS_NAME" value="org.example.test.domain.StrategyTest" />
+      <option name="METHOD_NAME" value="test_getRandomAwardId_ruleWeightValue" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="big-market-P-app" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.RaffleStrategyTest.test_performRaffle_blacklist" />
+        <item itemvalue="JUnit.RaffleStrategyTest.test_performRaffle" />
+        <item itemvalue="JUnit.StrategyTest.test_getRandomAwardId_ruleWeightValue" />
+        <item itemvalue="JUnit.StrategyTest.test_getRandomAwardId" />
+        <item itemvalue="JUnit.StrategyTest.testStrategy" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.25410.129" />
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-IU-251.25410.129" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="581ad661-cbca-44cb-8075-23fa7235be95" name="更改" comment="" />
+      <created>1764591131472</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764591131472</updated>
+      <workItem from="1764591132565" duration="932000" />
+      <workItem from="1764997818985" duration="28577000" />
+      <workItem from="1765085124312" duration="15303000" />
+      <workItem from="1765108514268" duration="818000" />
+      <workItem from="1765190600543" duration="8530000" />
+      <workItem from="1765280284451" duration="6047000" />
+      <workItem from="1765363943068" duration="3631000" />
+    </task>
+    <task id="LOCAL-00001" summary="mioglow-orm">
+      <option name="closed" value="true" />
+      <created>1765006353485</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1765006353485</updated>
+    </task>
+    <task id="LOCAL-00002" summary="mioglow-amory-rule-weight">
+      <option name="closed" value="true" />
+      <created>1765109189973</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1765109189973</updated>
+    </task>
+    <task id="LOCAL-00003" summary="mioglow-amory-rule-weight">
+      <option name="closed" value="true" />
+      <created>1765190897403</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1765190897403</updated>
+    </task>
+    <task id="LOCAL-00004" summary="mioglow-amory-rule-before">
+      <option name="closed" value="true" />
+      <created>1765367727823</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1765367727823</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="mioglow-orm" />
+    <MESSAGE value="mioglow-amory-rule-weight" />
+    <MESSAGE value="mioglow-amory-rule-before" />
+    <option name="LAST_COMMIT_MESSAGE" value="mioglow-amory-rule-before" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
