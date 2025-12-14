@@ -2,14 +2,14 @@ package org.example.domain.strategy.service.rule;
 
 
 import lombok.extern.slf4j.Slf4j;
-import org.example.domain.strategy.annotation.LogicStrategy;
+import org.example.domain.strategy.service.annotation.LogicStrategy;
 import org.example.domain.strategy.model.Entity.RuleActionEntity;
 import org.example.domain.strategy.model.Entity.RuleMatterEntity;
 import org.example.domain.strategy.model.valobj.RuleLogicCheckTypeVO;
 import org.example.domain.strategy.repository.IStrategyRepository;
-import org.example.domain.strategy.service.rule.factory.DefaultLogicFactory;
+import org.example.domain.strategy.service.rule.filter.impl.ILogicFilter;
+import org.example.domain.strategy.service.rule.filter.factory.DefaultLogicFactory;
 import org.springframework.stereotype.Component;
-import org.springframework.stereotype.Service;
 
 import javax.annotation.Resource;
 
@@ -19,7 +19,7 @@ import javax.annotation.Resource;
 @Slf4j
 @Component
 @LogicStrategy(logicModel = DefaultLogicFactory.LogicModel.RULE_LOCK)
-public class RuleLockLogicFilter implements ILogicFilter<RuleActionEntity.RaffleCenterEntity>{
+public class RuleLockLogicFilter implements ILogicFilter<RuleActionEntity.RaffleCenterEntity> {
     @Resource
     private IStrategyRepository repository;
 

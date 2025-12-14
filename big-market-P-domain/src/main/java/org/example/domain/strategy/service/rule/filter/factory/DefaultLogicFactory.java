@@ -1,10 +1,10 @@
-package org.example.domain.strategy.service.rule.factory;
+package org.example.domain.strategy.service.rule.filter.factory;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
-import org.example.domain.strategy.annotation.LogicStrategy;
+import org.example.domain.strategy.service.annotation.LogicStrategy;
 import org.example.domain.strategy.model.Entity.RuleActionEntity;
-import org.example.domain.strategy.service.rule.ILogicFilter;
+import org.example.domain.strategy.service.rule.filter.impl.ILogicFilter;
 import org.springframework.core.annotation.AnnotationUtils;
 import org.springframework.stereotype.Service;
 
